@@ -1,4 +1,4 @@
-#Atlassian AI Assistant
+###Atlassian AI Assistant
 
 > AI Confluence & Jira Knowledge Assistant powered by Atlassian MCP Server, Groq LLM, and a RAG pipeline with vector search.
 
