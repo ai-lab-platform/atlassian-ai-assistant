@@ -56,47 +56,6 @@ This assistant lets BAs, POs, developers, and scrum masters ask natural-language
 
 <img src="architecture.drawio.svg" alt="Architecture Diagram" width="100%" />
 
-> To edit the diagram, open [`docs/diagrams/architecture.drawio`](docs/diagrams/architecture.drawio) at [app.diagrams.net](https://app.diagrams.net). The SVG export is at [`architecture.drawio.svg`](architecture.drawio.svg).
-
-### High-Level Architecture
-
-```
-┌─────────────────────────────────────────────────────────────────────┐
-│                          USER LAYER                                  │
-│   BA / PO / Dev / QA  →  Chat UI / Slack / IDE Plugin               │
-└────────────────────────────┬────────────────────────────────────────┘
-                             │ Natural Language Query
-                             ▼
-┌─────────────────────────────────────────────────────────────────────┐
-│                     ORCHESTRATION LAYER                              │
-│                                                                      │
-│   ┌──────────────┐    ┌──────────────┐    ┌─────────────────────┐  │
-│   │  FastAPI     │    │  Prompt      │    │  Auth / RBAC        │  │
-│   │  Gateway     │───▶│  Orchestrator│───▶│  (Atlassian OAuth)  │  │
-│   └──────────────┘    └──────┬───────┘    └─────────────────────┘  │
-└──────────────────────────────┼──────────────────────────────────────┘
-                               │
-              ┌────────────────┼────────────────┐
-              ▼                ▼                ▼
-┌─────────────────┐  ┌─────────────────┐  ┌──────────────────────┐
-│  GROQ LLM API   │  │  ATLASSIAN MCP  │  │  VECTOR STORE (RAG)  │
-│  (llama-3.3-70b)│  │  SERVER         │  │  ChromaDB / Qdrant   │
-│                 │  │                 │  │                      │
-│  - Chat         │  │  - Confluence   │  │  - Embedded chunks   │
-│  - Summarize    │  │    Search       │  │  - Semantic search   │
-│  - Draft        │  │  - Jira Search  │  │  - Frequent artifact │
-└─────────────────┘  │  - Page Read    │  │    cache             │
-                     │  - Issue CRUD   │  └──────────────────────┘
-                     └─────────────────┘
-                               │
-              ┌────────────────┼────────────────┐
-              ▼                ▼                ▼
-┌─────────────────┐  ┌─────────────────┐  ┌──────────────────────┐
-│  CONFLUENCE     │  │  JIRA           │  │  AUDIT LOG           │
-│  Cloud/DC       │  │  Cloud/DC       │  │  (user, ts, sources, │
-│                 │  │                 │  │   action outcome)    │
-└─────────────────┘  └─────────────────┘  └──────────────────────┘
-```
 
 ### Component Responsibilities
 
