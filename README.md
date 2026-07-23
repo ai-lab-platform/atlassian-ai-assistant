@@ -54,9 +54,9 @@ This assistant lets BAs, POs, developers, and scrum masters ask natural-language
 
 ## Architecture
 
-The architecture diagram is available as a draw.io file at [`docs/diagrams/architecture.drawio`](docs/diagrams/architecture.drawio).
+<img src="architecture.drawio.svg" alt="Architecture Diagram" width="100%" />
 
-Open it at [app.diagrams.net](https://app.diagrams.net) by importing the file.
+> To edit the diagram, open [`docs/diagrams/architecture.drawio`](docs/diagrams/architecture.drawio) at [app.diagrams.net](https://app.diagrams.net). The SVG export is at [`architecture.drawio.svg`](architecture.drawio.svg).
 
 ### High-Level Architecture
 
