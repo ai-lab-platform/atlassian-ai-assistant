@@ -1,0 +1,68 @@
+[
+  {
+    "page_id": "CONF-001",
+    "title": "Sprint 42 Planning",
+    "space": "PROJ",
+    "parent_page": "PROJ Home",
+    "url": "https://example.atlassian.net/wiki/spaces/PROJ/pages/CONF-001",
+    "created": "2026-07-14T09:00:00Z",
+    "last_modified": "2026-07-28T09:00:00Z",
+    "author": "alice@example.com",
+    "body": "Sprint 42 Planning\n\nSprint Goal\nDeliver OAuth 2.0 login flow and MFA support for the user authentication revamp epic.\n\nCapacity\n8 engineers, 60 story points total.\n\nCommitted Stories\n- PROJ-102: Implement OAuth 2.0 login flow (13 points) — assigned to Bob\n- PROJ-105: Add MFA support (8 points) — assigned to Carol\n- PROJ-104: Update API docs for auth endpoints (3 points) — assigned to Dave\n- PROJ-103: Login redirect fails on Safari (5 points) — assigned to Eve\n\nDefinition of Done\n- Unit tests passing with >80% coverage\n- API documentation updated in Confluence\n- Code reviewed and merged to main\n- Deployed to staging environment\n\nRisks\n- OAuth library upgrade may introduce breaking changes — spike needed in day 1\n- Safari bug root cause unknown — may require additional investigation time\n\nDependencies\n- Platform team to provide updated API gateway config by day 3\n- Security team sign-off on OAuth implementation before merge"
+  },
+  {
+    "page_id": "CONF-002",
+    "title": "Sprint 42 Retrospective",
+    "space": "PROJ",
+    "parent_page": "PROJ Home",
+    "url": "https://example.atlassian.net/wiki/spaces/PROJ/pages/CONF-002",
+    "created": "2026-07-21T14:00:00Z",
+    "last_modified": "2026-07-28T16:30:00Z",
+    "author": "alice@example.com",
+    "body": "Sprint 42 Retrospective\n\nWhat Went Well\n- OAuth 2.0 flow delivered on time and passed security review\n- Team collaboration was strong — daily standups were focused\n- Automated test coverage increased from 72% to 84%\n\nWhat Could Be Improved\n- Safari bug took 3 days longer than estimated — need better cross-browser testing in CI\n- API docs were updated last minute — should be part of the story acceptance criteria\n- Too many context switches due to unplanned P2 incidents mid-sprint\n\nAction Items\n1. Add cross-browser Selenium tests to CI pipeline — Owner: Eve — Due: Sprint 43 day 3\n2. Update Definition of Done to require doc updates before story sign-off — Owner: Alice — Due: Sprint 43 planning\n3. Create an incident buffer of 5 points per sprint for unplanned work — Owner: Alice — Due: Sprint 43 planning\n4. Schedule OAuth library upgrade spike for Sprint 43 — Owner: Bob — Due: Sprint 43 day 1\n\nVelocity\n58 / 60 story points completed. PROJ-105 MFA support carried over to Sprint 43."
+  },
+  {
+    "page_id": "CONF-003",
+    "title": "API Gateway Architecture",
+    "space": "ENG",
+    "parent_page": "Engineering Architecture",
+    "url": "https://example.atlassian.net/wiki/spaces/ENG/pages/CONF-003",
+    "created": "2026-07-10T10:00:00Z",
+    "last_modified": "2026-07-25T11:00:00Z",
+    "author": "frank@example.com",
+    "body": "API Gateway Architecture Decision Record\n\nStatus\nAccepted\n\nContext\nThe current monolithic API is becoming a bottleneck. We need a scalable, observable API gateway layer that supports rate limiting, authentication, and routing to microservices.\n\nDecision\nAdopt AWS API Gateway with Lambda authorizers for authentication. Use Kong for internal service mesh routing.\n\nConsequences\n- All external traffic routes through API Gateway — single point of enforcement for auth and rate limiting\n- Lambda authorizer validates Atlassian OAuth tokens and injects user context into downstream requests\n- Kong handles internal east-west traffic with mTLS\n- Observability via Datadog APM on all gateway routes\n\nAlternatives Considered\n- NGINX reverse proxy: rejected — lacks native OAuth integration and observability\n- Apigee: rejected — cost and operational overhead too high for current team size\n\nImplementation Notes\n- Rate limits: 100 req/min per user, 1000 req/min per service account\n- Timeout: 30s hard limit on all routes\n- Circuit breaker: enabled on all downstream service calls"
+  },
+  {
+    "page_id": "CONF-004",
+    "title": "Incident Runbook - P1",
+    "space": "ENG",
+    "parent_page": "Engineering Operations",
+    "url": "https://example.atlassian.net/wiki/spaces/ENG/pages/CONF-004",
+    "created": "2026-07-15T10:00:00Z",
+    "last_modified": "2026-07-29T14:00:00Z",
+    "author": "grace@example.com",
+    "body": "P1 Incident Runbook\n\nDefinition\nA P1 incident is any outage or degradation affecting >20% of users or all users of a critical service.\n\nResponse SLA\nAcknowledge within 5 minutes, initial update within 15 minutes, resolution target 2 hours.\n\nStep 1 — Declare Incident\n- Post in #incidents Slack channel: 'P1 DECLARED — [service] — [brief description]'\n- Page on-call engineer via PagerDuty\n- Create Jira incident ticket using template: PLAT-INC-TEMPLATE\n\nStep 2 — Assemble War Room\n- Incident Commander: on-call lead\n- Technical Lead: service owner\n- Comms Lead: engineering manager\n- Join Zoom war room: https://example.zoom.us/j/warroom\n\nStep 3 — Diagnose\n- Check Datadog dashboard: https://app.datadoghq.com/dashboard/p1\n- Review recent deployments in ArgoCD\n- Check error rates in Kibana: index pattern 'prod-*'\n- Run health check: curl https://api.example.com/health\n\nStep 4 — Mitigate\n- If deployment-related: rollback via ArgoCD to last known good version\n- If database-related: failover to read replica, page DBA\n- If third-party dependency: enable circuit breaker, serve cached responses\n\nStep 5 — Resolve and Post-Mortem\n- Post resolution message in #incidents\n- Close Jira ticket with resolution notes\n- Schedule post-mortem within 48 hours\n- Post-mortem template: CONF-005"
+  },
+  {
+    "page_id": "CONF-005",
+    "title": "Release Notes v2.4.0",
+    "space": "OPS",
+    "parent_page": "Release Management",
+    "url": "https://example.atlassian.net/wiki/spaces/OPS/pages/CONF-005",
+    "created": "2026-07-18T09:00:00Z",
+    "last_modified": "2026-07-30T10:00:00Z",
+    "author": "henry@example.com",
+    "body": "Release Notes v2.4.0\n\nRelease Info\nRelease Date: 2025-01-20\nRelease Manager: Henry\n\nNew Features\n- OAuth 2.0 login flow (PROJ-102): Users can now authenticate using their Google or Microsoft accounts via OAuth 2.0. Supports PKCE flow for enhanced security.\n- API rate limiting (PLAT-210): Per-user rate limits enforced at the API gateway layer. Default: 100 requests/minute.\n- Datadog APM integration (PLAT-202): Full distributed tracing enabled across all services. Trace IDs propagated in response headers.\n\nBug Fixes\n- PROJ-103: Fixed Safari login redirect loop caused by SameSite cookie attribute mismatch.\n- PLAT-203: Resolved memory leak in event processor — heap usage reduced by 40%.\n- Fixed intermittent 504 timeout on /api/v2/search under high load.\n\nKnown Issues\n- MFA support (PROJ-105) is not included in this release — carried to v2.5.0.\n- Datadog trace sampling rate defaults to 10% in production — increase via DATADOG_SAMPLE_RATE env var if needed.\n\nUpgrade Notes\n- Run database migration: python manage.py migrate\n- Update environment variable: OAUTH_CALLBACK_URL must be set to the new /auth/callback endpoint\n- Clear Redis session cache after deployment to avoid stale session conflicts"
+  },
+  {
+    "page_id": "CONF-006",
+    "title": "Onboarding Guide - New Engineers",
+    "space": "OPS",
+    "parent_page": "People and Culture",
+    "url": "https://example.atlassian.net/wiki/spaces/OPS/pages/CONF-006",
+    "created": "2026-07-01T09:00:00Z",
+    "last_modified": "2026-07-28T09:00:00Z",
+    "author": "alice@example.com",
+    "body": "Onboarding Guide for New Engineers\n\nWelcome\nWelcome to the team! Complete these steps in order during your first week.\n\nDay 1 — Access and Setup\n1. Request Atlassian access from your manager — you need Confluence and Jira access for your team spaces\n2. Set up your development environment: clone the main repo, install dependencies (see README)\n3. Join Slack channels: #engineering, #incidents, #deployments, #your-team\n4. Set up VPN access — required for internal services\n5. Complete security training in the LMS (mandatory, due within 7 days)\n\nDay 2 — Codebase Orientation\n1. Read the API Gateway Architecture ADR (CONF-003)\n2. Run the local development environment: docker-compose up\n3. Run the test suite: pytest — all tests should pass\n4. Read the P1 Incident Runbook (CONF-004) — you may be on-call within 30 days\n\nDay 3 — First Contribution\n1. Pick up a 'good first issue' ticket from the backlog\n2. Create a feature branch: git checkout -b feature/PROJ-XXX-description\n3. Submit a PR — request review from your buddy engineer\n4. Attend sprint standup at 9:30am daily\n\nKey Contacts\n- Engineering Manager: Alice (alice@example.com)\n- On-call rotation: PagerDuty schedule 'Engineering Primary'\n- IT Helpdesk: #it-helpdesk Slack channel"
+  }
+]
