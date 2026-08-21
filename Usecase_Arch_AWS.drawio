@@ -1,0 +1,115 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="ul4DyUJO3pllH7U3ZpjK">
+    <mxGraphModel dx="1667" dy="602" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cnB6vauYiXvtsbPm0NN1-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;verticalAlign=top;" value="&amp;nbsp;INTERACTION LAYER" vertex="1">
+          <mxGeometry height="60" width="770" x="40" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="cnB6vauYiXvtsbPm0NN1-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Chat UI" vertex="1">
+          <mxGeometry height="30" width="200" x="424" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="cnB6vauYiXvtsbPm0NN1-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="VS Code / IDE" vertex="1">
+          <mxGeometry height="30" width="200" x="181" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="cnB6vauYiXvtsbPm0NN1-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;verticalAlign=top;" value="API GATEWAY LAYER" vertex="1">
+          <mxGeometry height="71" width="770" x="40" y="253" as="geometry" />
+        </mxCell>
+        <mxCell id="cnB6vauYiXvtsbPm0NN1-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="AWS APP RUNNER" vertex="1">
+          <mxGeometry height="30" width="212" x="304" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="qJDTTstM6vWgA0ZIQM1k-14" parent="1" style="shape=doubleArrow;direction=south;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="25" width="25" x="396.5" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="qJDTTstM6vWgA0ZIQM1k-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;verticalAlign=top;" value="ORCHESTRATION&amp;nbsp; LAYER" vertex="1">
+          <mxGeometry height="70" width="770" x="40" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="cnB6vauYiXvtsbPm0NN1-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="AWS BEDROCK AGENT" vertex="1">
+          <mxGeometry height="30" width="207" x="303" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="qJDTTstM6vWgA0ZIQM1k-16" parent="1" style="shape=doubleArrow;direction=south;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="25" x="396.5" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="LCQpiDwM3lZGF6nwHPkP-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;verticalAlign=top;" value="AGENT LAYER ( BEDROCK MULTI AGENS )" vertex="1">
+          <mxGeometry height="80" width="770" x="40" y="462" as="geometry" />
+        </mxCell>
+        <mxCell id="LCQpiDwM3lZGF6nwHPkP-3" parent="1" style="shape=doubleArrow;direction=south;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="25" x="392.5" y="432" as="geometry" />
+        </mxCell>
+        <mxCell id="qJDTTstM6vWgA0ZIQM1k-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="REQUIREMENT AGENT" vertex="1">
+          <mxGeometry height="30" width="154" x="110" y="492" as="geometry" />
+        </mxCell>
+        <mxCell id="qJDTTstM6vWgA0ZIQM1k-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="TESTCASE AGENT" vertex="1">
+          <mxGeometry height="30" width="133" x="437" y="492" as="geometry" />
+        </mxCell>
+        <mxCell id="qJDTTstM6vWgA0ZIQM1k-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="DESIGN AGENT" vertex="1">
+          <mxGeometry height="30" width="132" x="285.5" y="492" as="geometry" />
+        </mxCell>
+        <mxCell id="qJDTTstM6vWgA0ZIQM1k-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="SUPPORT AGENT" vertex="1">
+          <mxGeometry height="30" width="151" x="590" y="492" as="geometry" />
+        </mxCell>
+        <mxCell id="LCQpiDwM3lZGF6nwHPkP-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;verticalAlign=top;" value="CONTEXT AND KNOWLEDGE LAYER" vertex="1">
+          <mxGeometry height="90" width="770" x="40" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="LCQpiDwM3lZGF6nwHPkP-5" parent="1" style="shape=doubleArrow;direction=south;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="25" x="392.5" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="cnB6vauYiXvtsbPm0NN1-10" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="OPENSERACH" vertex="1">
+          <mxGeometry height="65" width="107.75" x="670" y="592.5" as="geometry" />
+        </mxCell>
+        <mxCell id="cnB6vauYiXvtsbPm0NN1-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="AMAZON TITAN/NOVA" vertex="1">
+          <mxGeometry height="40" width="117" x="57.75" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="qJDTTstM6vWgA0ZIQM1k-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="AWS BEDROCK KNOWLEGE BASE" vertex="1">
+          <mxGeometry height="40" width="132" x="194" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="qJDTTstM6vWgA0ZIQM1k-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="S3" vertex="1">
+          <mxGeometry height="40" width="117" x="531.5" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="LCQpiDwM3lZGF6nwHPkP-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;verticalAlign=top;" value="MCP INTEGRATION LAYER" vertex="1">
+          <mxGeometry height="170" width="770" x="40" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="LCQpiDwM3lZGF6nwHPkP-11" parent="1" style="shape=doubleArrow;direction=south;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="25" x="392.5" y="675" as="geometry" />
+        </mxCell>
+        <mxCell id="qJDTTstM6vWgA0ZIQM1k-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="ATLASSIAN&amp;nbsp;&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;MCP SERVER&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="290" x="265" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="LCQpiDwM3lZGF6nwHPkP-12" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="CONFLUENCE" vertex="1">
+          <mxGeometry height="65" width="120" x="270" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="LCQpiDwM3lZGF6nwHPkP-13" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="JIRA" vertex="1">
+          <mxGeometry height="65" width="126" x="421.5" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="LCQpiDwM3lZGF6nwHPkP-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#3A5431;fillColor=#6d8764;align=center;verticalAlign=middle;rounded=0;fontColor=#ffffff;" value="AI - CONFLUENCE AND JIRA&amp;nbsp; KNOWLEDGE ASSISTANT" vertex="1">
+          <mxGeometry height="42" width="780" x="30" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="LCQpiDwM3lZGF6nwHPkP-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;verticalAlign=top;" value="USERS" vertex="1">
+          <mxGeometry height="70" width="780" x="32" y="59" as="geometry" />
+        </mxCell>
+        <mxCell id="LCQpiDwM3lZGF6nwHPkP-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="BUSINESS ANALYST" vertex="1">
+          <mxGeometry height="30" width="144.5" x="44" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="LCQpiDwM3lZGF6nwHPkP-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="PRODUCT OWNER" vertex="1">
+          <mxGeometry height="30" width="144.5" x="194" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="LCQpiDwM3lZGF6nwHPkP-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="SCRUM MASTER" vertex="1">
+          <mxGeometry height="30" width="144.5" x="347" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="LCQpiDwM3lZGF6nwHPkP-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="DEVELOPER" vertex="1">
+          <mxGeometry height="30" width="144.5" x="504" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="LCQpiDwM3lZGF6nwHPkP-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="QUALITY ANALYST" vertex="1">
+          <mxGeometry height="30" width="144.5" x="659.5" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="LCQpiDwM3lZGF6nwHPkP-22" parent="1" style="shape=doubleArrow;direction=south;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="25" x="397.5" y="129" as="geometry" />
+        </mxCell>
+        <mxCell id="LVcQVKwbbfa-7Vt74XcU-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="AWS BEDROCK AGENT CORE GATEWAY" vertex="1">
+          <mxGeometry height="40" width="162.75" x="344" y="608" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
